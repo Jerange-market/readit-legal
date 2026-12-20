@@ -9,16 +9,19 @@
   --primary-dark: #1d4ed8;
   --primary-soft: #eff6ff;
   --navy: #0b1f3a;
-  --danger-bg: #fef2f2;
-  --danger-border: #fecaca;
-  --danger-text: #991b1b;
+  --accent-soft: #dbeafe;
   --radius: 16px;
   --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
   --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -32,8 +35,14 @@ body {
   flex-direction: column;
 }
 
-a { color: var(--primary); text-decoration: none; }
-a:hover { text-decoration: underline; }
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
 
 /* Header */
 .site-header {
@@ -59,37 +68,41 @@ a:hover { text-decoration: underline; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   text-decoration: none;
 }
 
-.brand:hover { text-decoration: none; }
+.brand:hover {
+  text-decoration: none;
+}
 
 .brand-logo {
-  height: 44px;
-  width: 44px;
+  height: 46px;
+  width: 46px;
   object-fit: contain;
   border-radius: 10px;
   background: #ffffff;
   border: 1px solid var(--border);
-  padding: 2px;
+  padding: 3px;
 }
 
 .brand-name {
-  font-size: 1.45rem;
+  font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--text);
 }
 
-.brand-name span { color: var(--primary); }
+.brand-name span {
+  color: var(--primary);
+}
 
 .top-nav {
   display: flex;
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
-  font-size: 0.94rem;
+  font-size: 0.93rem;
   font-weight: 600;
 }
 
@@ -121,7 +134,7 @@ a:hover { text-decoration: underline; }
   background: linear-gradient(135deg, #0b1f3a 0%, #1e3a8a 55%, #2563eb 100%);
   color: #ffffff;
   border-radius: 22px;
-  padding: 44px 38px;
+  padding: 46px 40px;
   margin-bottom: 32px;
   box-shadow: var(--shadow);
 }
@@ -141,8 +154,8 @@ a:hover { text-decoration: underline; }
 }
 
 .hero h1 {
-  margin: 0 0 10px;
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin: 0 0 12px;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
   line-height: 1.2;
   letter-spacing: -0.02em;
 }
@@ -150,14 +163,22 @@ a:hover { text-decoration: underline; }
 .hero p {
   margin: 0;
   color: #dbeafe;
-  max-width: 680px;
-  font-size: 1.03rem;
+  max-width: 700px;
+  font-size: 1.04rem;
+}
+
+.hero-tagline {
+  margin-top: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  font-size: 0.95rem;
 }
 
 /* Hub cards */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 20px;
   margin-bottom: 32px;
 }
@@ -170,6 +191,12 @@ a:hover { text-decoration: underline; }
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.policy-card:hover {
+  transform: translateY(-2px);
+  border-color: #bfdbfe;
 }
 
 .policy-card .card-icon {
@@ -187,7 +214,7 @@ a:hover { text-decoration: underline; }
 
 .policy-card h2 {
   margin: 0 0 8px;
-  font-size: 1.18rem;
+  font-size: 1.16rem;
   color: var(--text);
 }
 
@@ -209,12 +236,13 @@ a:hover { text-decoration: underline; }
   background: var(--primary-soft);
   border: 1px solid #bfdbfe;
   border-radius: var(--radius);
-  padding: 24px 28px;
+  padding: 26px 30px;
+  margin-bottom: 24px;
 }
 
 .info-banner h2 {
-  margin: 0 0 6px;
-  font-size: 1.15rem;
+  margin: 0 0 8px;
+  font-size: 1.18rem;
   color: #1e3a8a;
 }
 
@@ -228,30 +256,37 @@ a:hover { text-decoration: underline; }
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 40px;
+  padding: 42px;
   box-shadow: var(--shadow);
 }
 
 .doc-header {
   border-bottom: 1px solid var(--border);
-  padding-bottom: 18px;
-  margin-bottom: 26px;
+  padding-bottom: 20px;
+  margin-bottom: 28px;
 }
 
 .doc-header h1 {
   margin: 0 0 8px;
-  font-size: clamp(1.7rem, 3.2vw, 2.2rem);
+  font-size: clamp(1.75rem, 3.2vw, 2.25rem);
   letter-spacing: -0.02em;
 }
 
 .doc-meta {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
 }
 
 .doc-container h2 {
-  margin: 28px 0 10px;
+  margin: 30px 0 12px;
   font-size: 1.22rem;
+  color: var(--text);
+  padding-bottom: 4px;
+}
+
+.doc-container h3 {
+  margin: 22px 0 8px;
+  font-size: 1.05rem;
   color: var(--text);
 }
 
@@ -263,30 +298,35 @@ a:hover { text-decoration: underline; }
 
 .doc-container ul {
   padding-left: 22px;
-  margin: 10px 0;
+  margin: 10px 0 16px;
 }
 
 .doc-container li {
   margin-bottom: 8px;
 }
 
+.doc-container strong {
+  color: #0f172a;
+}
+
 /* Callouts */
 .callout {
-  padding: 18px 20px;
+  padding: 18px 22px;
   border-radius: 12px;
   margin: 18px 0;
   border: 1px solid var(--border);
 }
 
-.callout-danger {
-  background: var(--danger-bg);
-  border-color: var(--danger-border);
-  color: var(--danger-text);
-  font-weight: 500;
+.callout-important {
+  background: #fffbeb;
+  border-color: #fde68a;
+  color: #78350f;
 }
 
-.callout-danger strong {
-  color: #7f1d1d;
+.callout-info {
+  background: var(--primary-soft);
+  border-color: #bfdbfe;
+  color: #1e3a8a;
 }
 
 /* Table */
@@ -294,14 +334,15 @@ a:hover { text-decoration: underline; }
   width: 100%;
   border-collapse: collapse;
   margin: 18px 0;
-  font-size: 0.94rem;
+  font-size: 0.95rem;
 }
 
 .policy-table th,
 .policy-table td {
   border: 1px solid var(--border);
-  padding: 11px 14px;
+  padding: 12px 14px;
   text-align: left;
+  vertical-align: top;
 }
 
 .policy-table th {
@@ -309,11 +350,21 @@ a:hover { text-decoration: underline; }
   font-weight: 700;
 }
 
+/* Back link */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: var(--primary);
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
   background: var(--surface);
-  padding: 22px 24px;
+  padding: 24px;
 }
 
 .footer-inner {
@@ -335,6 +386,10 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 680px) {
-  .hero { padding: 28px 22px; }
-  .doc-container { padding: 24px 20px; }
+  .hero {
+    padding: 30px 22px;
+  }
+  .doc-container {
+    padding: 26px 20px;
+  }
 }
