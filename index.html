@@ -4,210 +4,88 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReadIt — Legal & Trust Center</title>
-  <style>
-    :root {
-      --bg: #f8fafc; --surface: #ffffff; --soft: #f1f5f9;
-      --text: #0f172a; --muted: #475569; --border: #e2e8f0;
-      --primary: #2563eb; --primary-soft: #eff6ff;
-      --danger-bg: #fef2f2; --danger-border: #fecaca; --danger-text: #991b1b;
-      --radius: 16px; --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
-    a { color: var(--primary); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
-    .header-inner { max-width: 1050px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
-    .brand-link { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-    .brand-link svg { height: 44px; width: auto; }
-    .top-nav { display: flex; gap: 18px; flex-wrap: wrap; font-weight: 600; font-size: 0.95rem; }
-    .top-nav a { color: var(--muted); padding-bottom: 4px; border-bottom: 2px solid transparent; }
-    .top-nav a:hover { color: var(--primary); border-bottom-color: var(--primary); text-decoration: none; }
-    .container { max-width: 1050px; margin: 0 auto; padding: 36px 24px 72px; }
-    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%); color: #fff; border-radius: 24px; padding: 44px 36px; margin-bottom: 28px; }
-    .hero-badge { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); color: #dbeafe; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
-    .hero h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; }
-    .hero p { margin: 0; color: #dbeafe; max-width: 650px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 28px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; }
-    .card-icon { width: 42px; height: 42px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; margin-bottom: 14px; }
-    .card h2 { margin: 0 0 8px; font-size: 1.18rem; }
-    .card p { margin: 0 0 18px; color: var(--muted); font-size: 0.94rem; }
-    .policy-doc { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 36px; box-shadow: var(--shadow); margin-bottom: 28px; scroll-margin-top: 86px; }
-    .policy-doc h2 { margin-top: 28px; font-size: 1.25rem; }
-    .doc-title { margin: 0 0 6px; font-size: 1.9rem; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
-    .doc-meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 18px; }
-    .callout-danger { background: var(--danger-bg); border: 1px solid var(--danger-border); color: var(--danger-text); padding: 16px 18px; border-radius: 12px; margin: 16px 0; font-weight: 500; }
-    .callout-info { background: var(--primary-soft); border: 1px solid #bfdbfe; color: #1e3a8a; padding: 16px 18px; border-radius: 12px; margin: 16px 0; }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
-    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
-    th { background: var(--soft); }
-    .back-top { display: inline-block; margin-top: 18px; font-weight: 600; }
-    footer { border-top: 1px solid var(--border); background: var(--surface); padding: 24px; text-align: center; color: var(--muted); font-size: 0.9rem; }
-    footer a { margin: 0 8px; }
-    @media (max-width: 640px) { .policy-doc, .hero { padding: 24px 18px; } }
-  </style>
+  <meta name="description" content="Official Legal & Trust Center for ReadIt: Terms, Privacy Policy, Content Policy, and About." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand-link" href="#top" aria-label="ReadIt Legal Center">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
-          <defs>
-            <linearGradient id="rGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#2563eb"/><stop offset="55%" stop-color="#1d4ed8"/><stop offset="100%" stop-color="#38bdf8"/>
-            </linearGradient>
-          </defs>
-          <rect x="4" y="6" width="52" height="52" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="2"/>
-          <path d="M15 21 L22 19 L22 44 L15 46 Z" fill="#60a5fa"/>
-          <path d="M19 20 L26 18 L26 43 L19 45 Z" fill="#3b82f6"/>
-          <path d="M23 19 L29 17.5 L29 42.5 L23 44 Z" fill="#3b82f6"/>
-          <path d="M29 18.5 C38 18.5 44 22 44 28.5 C44 33.5 40.5 37 36 38.2 L44.5 46.5 L37.5 47.5 L30.5 39.2 L29 39.2 Z M34.5 24 L34.5 33.5 L35.8 33.5 C39.2 33.5 41 31.8 41 28.8 C41 25.8 39.2 24 35.8 24 Z" fill="url(#rGrad)"/>
-          <text x="68" y="41" font-family="system-ui, Arial, sans-serif" font-size="30" font-weight="800" fill="#0f172a">Read<tspan fill="#2563eb">It</tspan></text>
-        </svg>
+      <a class="brand" href="index.html" aria-label="ReadIt Legal Center">
+        <img src="logo.png" alt="ReadIt Logo" class="brand-logo" />
+        <span class="brand-name">Read<span>It</span></span>
       </a>
-      <nav class="top-nav">
-        <a href="#top">Legal Center</a>
-        <a href="#terms">Terms of Service</a>
-        <a href="#privacy">Privacy Policy</a>
-        <a href="#content-policy">Content Policy</a>
+
+      <nav class="top-nav" aria-label="Main Navigation">
+        <a href="index.html" class="active">Legal Center</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="content-policy.html">Content Policy</a>
+        <a href="about.html">About Us</a>
       </nav>
     </div>
   </header>
 
-  <main class="container" id="top">
+  <main class="page-wrap">
     <section class="hero">
       <span class="hero-badge">Official ReadIt Policies</span>
       <h1>Legal &amp; Trust Center</h1>
-      <p>Transparent rules for reading, publishing, and protecting creators on ReadIt — books behind movies, high-school education, and original novels.</p>
+      <p>
+        ReadIt connects readers with books behind movies, high-school education subjects,
+        and original novels with text-to-speech listening. Read our official policies below.
+      </p>
     </section>
 
-    <section class="grid">
-      <article class="card">
-        <div>
-          <div class="card-icon">⚖️</div>
-          <h2>Terms of Service</h2>
-          <p>Account rules, copyright compliance, and financial liability for illegal uploads.</p>
-        </div>
-        <a href="#terms">Read Terms →</a>
+    <section class="card-grid">
+      <article class="policy-card">
+        <div class="card-icon" aria-hidden="true">⚖️</div>
+        <h2>Terms &amp; Conditions</h2>
+        <p>Account rules, acceptable use, copyright compliance, and financial liability for illegal uploads.</p>
+        <a class="card-btn" href="terms.html">Open Terms &amp; Conditions →</a>
       </article>
-      <article class="card">
-        <div>
-          <div class="card-icon">🔒</div>
-          <h2>Privacy Policy</h2>
-          <p>How ReadIt collects, uses, and protects your account and upload data.</p>
-        </div>
-        <a href="#privacy">Read Privacy Policy →</a>
+
+      <article class="policy-card">
+        <div class="card-icon" aria-hidden="true">🔒</div>
+        <h2>Privacy Policy</h2>
+        <p>How ReadIt collects, stores, and protects your account, reading progress, and uploads.</p>
+        <a class="card-btn" href="privacy.html">Open Privacy Policy →</a>
       </article>
-      <article class="card">
-        <div>
-          <div class="card-icon">📚</div>
-          <h2>Content Policy</h2>
-          <p>Allowed uploads, moderation review, takedowns, and fines for violations.</p>
-        </div>
-        <a href="#content-policy">Read Content Policy →</a>
+
+      <article class="policy-card">
+        <div class="card-icon" aria-hidden="true">📚</div>
+        <h2>Content Policy</h2>
+        <p>Allowed uploads, admin moderation review, copyright takedowns, and enforcement rules.</p>
+        <a class="card-btn" href="content-policy.html">Open Content Policy →</a>
+      </article>
+
+      <article class="policy-card">
+        <div class="card-icon" aria-hidden="true">ℹ️</div>
+        <h2>About Us</h2>
+        <p>Learn what ReadIt is, how the platform works, and our commitment to legal reading.</p>
+        <a class="card-btn" href="about.html">Open About Us →</a>
       </article>
     </section>
 
-    <!-- TERMS -->
-    <article class="policy-doc" id="terms">
-      <h1 class="doc-title">Terms of Service</h1>
-      <div class="doc-meta">Last updated: December 2026 · Applies to ReadIt Web Platform</div>
-
-      <h2>1. Acceptance of Terms</h2>
-      <p>By creating an account, accessing, or using ReadIt, you agree to these Terms of Service. If you do not agree, you must not use the platform.</p>
-
-      <h2>2. Zero Tolerance for Copyright Violations (Fines &amp; Penalties)</h2>
-      <div class="callout-danger">
-        You may ONLY upload books, manuscripts, or documents that you have written yourself, or content that is legally in the Public Domain.
-        <br/><br/>
-        Uploading copyrighted material that you do not own is strictly prohibited. If you upload stolen or copyrighted content, ReadIt will immediately terminate your account. Furthermore, <strong>you agree to be held 100% financially liable for any legal fees, statutory damages, and fines incurred by ReadIt</strong> as a result of your illegal uploads. We will cooperate fully with law enforcement and rights holders to prosecute violators to the fullest extent of the law.
-      </div>
-
-      <h2>3. Account Responsibilities</h2>
-      <p>You are responsible for maintaining the confidentiality of your password and for all activities under your account. You must be at least 13 years old to use ReadIt.</p>
-
-      <h2>4. User Conduct &amp; Content Moderation</h2>
-      <p>You agree not to upload hateful, abusive, spam, or illegal content. Our Admin team reviews uploads before publishing. We reserve the right to reject, remove, or ban any content or account without prior notice.</p>
-
-      <h2>5. Text-to-Speech &amp; Audio Usage</h2>
-      <p>Text-to-Speech (TTS) features are for personal, non-commercial reading and accessibility use only. You may not scrape, record, or redistribute audio generated by ReadIt.</p>
-
-      <h2>6. Limitation of Liability</h2>
-      <p>ReadIt is provided "as is" without warranties of any kind. We are not responsible for damages, lost data, or legal issues resulting from user-generated content or downtime.</p>
-      <a class="back-top" href="#top">↑ Back to top</a>
-    </article>
-
-    <!-- PRIVACY -->
-    <article class="policy-doc" id="privacy">
-      <h1 class="doc-title">Privacy Policy</h1>
-      <div class="doc-meta">Last updated: December 2026 · Applies to ReadIt Web Platform</div>
-
-      <h2>1. Information We Collect</h2>
-      <p>When you create an account on ReadIt, we collect your email address, username, and encrypted password. If you upload books, we collect the file content, metadata, and your IP address for security and legal tracking.</p>
-
-      <h2>2. How We Use Your Data</h2>
-      <p>We use your data to authenticate login, save reading progress, display reviews, operate Text-to-Speech, and moderate uploads. We do not sell your personal data to third parties.</p>
-
-      <h2>3. File Uploads and Public Display</h2>
-      <p>Uploaded content is stored on our infrastructure (powered by Supabase). If approved by an Admin, it becomes publicly visible. Do not upload private personal information.</p>
-
-      <h2>4. Data Retention and Deletion</h2>
-      <p>You may request deletion of your account and personal data at any time. Public content may remain on the platform unless you specifically request its removal.</p>
-
-      <h2>5. Security</h2>
-      <p>We use industry-standard security including Supabase Authentication. No method of transmission or storage is 100% secure.</p>
-      <a class="back-top" href="#top">↑ Back to top</a>
-    </article>
-
-    <!-- CONTENT POLICY -->
-    <article class="policy-doc" id="content-policy">
-      <h1 class="doc-title">Content Policy</h1>
-      <div class="doc-meta">Last updated: December 2026 · Applies to All User Uploads &amp; Reviews</div>
-
-      <h2>1. Allowed Content</h2>
-      <ul>
-        <li>Original books, stories, or educational notes you personally wrote</li>
-        <li>Works legally in the Public Domain (e.g. Project Gutenberg classics)</li>
-        <li>Content you hold explicit written rights to distribute</li>
-      </ul>
-
-      <h2>2. Prohibited Content</h2>
-      <ul>
-        <li>Copyrighted books uploaded without permission</li>
-        <li>Fan fiction of copyrighted IP or unauthorized translations</li>
-        <li>Hate speech, abuse, spam, malware, or illegal material</li>
-      </ul>
-
-      <h2>3. Moderation &amp; Enforcement</h2>
-      <table>
-        <thead>
-          <tr><th>Violation</th><th>Action Taken</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Formatting / incomplete metadata</td><td>Rejected with note for resubmission</td></tr>
-          <tr><td>Spam or abusive content</td><td>Removed + account warning/suspension</td></tr>
-          <tr><td>Copyrighted work without rights</td><td>Removed, account terminated, financial liability enforced</td></tr>
-        </tbody>
-      </table>
-
-      <h2>4. Fines &amp; Financial Liability</h2>
-      <div class="callout-danger">
-        Uploading stolen or copyrighted material without legal rights is strictly prohibited. Violators will have their accounts terminated and are financially liable for legal fees, damages, and fines incurred by ReadIt.
-      </div>
-      <a class="back-top" href="#top">↑ Back to top</a>
-    </article>
+    <section class="info-banner">
+      <h2>Core Rule of ReadIt</h2>
+      <p>
+        Upload only work you wrote yourself or content legally in the Public Domain.
+        Every user upload is reviewed by admins before it is published.
+      </p>
+    </section>
   </main>
 
-  <footer>
-    <div>© 2026 ReadIt. All rights reserved.</div>
-    <div style="margin-top:8px;">
-      <a href="#terms">Terms of Service</a> ·
-      <a href="#privacy">Privacy Policy</a> ·
-      <a href="#content-policy">Content Policy</a>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 ReadIt. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="content-policy.html">Content Policy</a>
+        <a href="about.html">About Us</a>
+      </div>
     </div>
   </footer>
+
 </body>
 </html>
